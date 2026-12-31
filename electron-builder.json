@@ -1,0 +1,21 @@
+{
+  "appId": "com.kineta.fps",
+  "productName": "KINETA",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/main.cjs",
+    "package.json"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "artifactName": "KINETA-Win64.exe"
+  }
+}

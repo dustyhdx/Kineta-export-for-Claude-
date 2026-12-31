@@ -1,0 +1,6 @@
+{
+  "name": "KINETA",
+  "description": "High-octane 3D brutalist movement shooter and precision aim trainer combining Quake/Source momentum physics, STRAFTAT sliding and leaning, VHOLUME kinetic rails, and KovaaK's click feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
